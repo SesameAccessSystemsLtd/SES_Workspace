@@ -1,0 +1,55 @@
+{
+  "api": {
+    "base": "https://chronicleonlineapi.azurewebsites.net",
+    "token_url": "https://chronicleonlineapi.azurewebsites.net/token",
+    "scope": null,
+    "rate_limit": {"requests": 10, "per_seconds": 600},
+    "page_size": 500,
+    "_note": "scope: the swagger lists 'api1'; set it only if the token request is refused without it."
+  },
+  "asana": {
+    "workspace": "357939803556123",
+    "build_schedule_project": "852956628490855",
+    "project_name_field": "1202882645384174",
+    "monitored_parts": [
+      "1220026961278842",
+      "1216745444710063",
+      "1213299484413967",
+      "1213299484413957",
+      "1213299484413962",
+      "1213299484413952",
+      "1213299484413947",
+      "1213299484467968",
+      "1209854002969066",
+      "1209854006573940",
+      "1209854006573950"
+    ]
+  },
+  "link_field": "Custom1",
+  "sites": {
+    "plan_file": "data/Sesame_Lift_Locations/jibble_import/jibble_plan.json",
+    "ringfence_m": 50,
+    "_note": "plan_file is local only (client addresses, gitignored). Ringfence units are assumed to be metres: check the first cost centre in the Chronicle screen."
+  },
+  "activities": [
+    {"Name": "Welding / Fabrication", "Code": "WELD"},
+    {"Name": "Assembly", "Code": "ASSY"},
+    {"Name": "QC", "Code": "QC"},
+    {"Name": "Wiring", "Code": "WIRE"},
+    {"Name": "Cut", "Code": "CUT"},
+    {"Name": "Paint", "Code": "PAINT"},
+    {"Name": "Drill", "Code": "DRILL"},
+    {"Name": "Rework", "Code": "REWORK"},
+    {"Name": "Prep", "Code": "PREP"},
+    {"Name": "Machining", "Code": "MACH"},
+    {"Name": "General Work", "Code": "GEN"},
+    {"Name": "Workshop Maintenance", "Code": "MAINT"},
+    {"Name": "QC Task", "Code": "QCTASK"},
+    {"Name": "Uni Work", "Code": "UNI"},
+    {"Name": "Servicing FULL", "Code": "SERV"},
+    {"Name": "1 off Service", "Code": "SERV1"},
+    {"Name": "CALLOUT", "Code": "CALL"},
+    {"Name": "Install", "Code": "INST"}
+  ],
+  "max_block_hours": 16
+}
